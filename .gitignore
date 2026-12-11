@@ -1,0 +1,27 @@
+# 账号与本地状态（禁止提交）
+config.json
+config_旧账号备份.json
+已签到.json
+运行日志.txt
+device.json
+enc.txt
+qr/*
+!qr/.gitkeep
+
+# 临时探测脚本
+probe_*.py
+
+# 本地备份
+轻签_备份_*.py
+
+# 旧参考目录（不随发布）
+old/
+异步版/
+PRO-test/
+tools/
+chaoxingsign.py
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
