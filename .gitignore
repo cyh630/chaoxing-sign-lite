@@ -9,7 +9,7 @@ qr/*
 !qr/.gitkeep
 
 # 临时探测脚本
-probe_*.py
+probe*.py
 
 # 本地备份
 轻签_备份_*.py
